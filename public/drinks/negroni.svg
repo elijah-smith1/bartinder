@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="negroni" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626"/>
+      <stop offset="100%" style="stop-color:#991b1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#1c1c24"/>
+  <!-- Rocks glass -->
+  <rect x="55" y="70" width="90" height="90" rx="8" fill="url(#negroni)" opacity="0.85"/>
+  <!-- Large ice cube -->
+  <rect x="70" y="85" width="60" height="60" rx="8" fill="#ffffff" opacity="0.25"/>
+  <!-- Orange peel twist -->
+  <path d="M125 55 Q140 65 135 80 Q145 75 150 60" stroke="#f97316" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>
+
+

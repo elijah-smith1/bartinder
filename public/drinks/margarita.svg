@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="lime" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#84cc16"/>
+      <stop offset="100%" style="stop-color:#65a30d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef9c3"/>
+      <stop offset="50%" style="stop-color:#fef08a"/>
+      <stop offset="100%" style="stop-color:#fde047"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#1c1c24"/>
+  <!-- Glass -->
+  <path d="M60 70 L140 70 L120 160 L80 160 Z" fill="url(#glass)" opacity="0.9"/>
+  <!-- Stem -->
+  <rect x="95" y="160" width="10" height="25" fill="#a1a1aa"/>
+  <!-- Base -->
+  <ellipse cx="100" cy="185" rx="25" ry="5" fill="#a1a1aa"/>
+  <!-- Salt rim -->
+  <ellipse cx="100" cy="70" rx="40" ry="6" fill="#ffffff" opacity="0.5"/>
+  <!-- Lime wedge -->
+  <path d="M135 55 Q150 70 140 85 L130 70 Z" fill="url(#lime)"/>
+</svg>
+
+

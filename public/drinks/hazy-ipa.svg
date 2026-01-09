@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="hazy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fcd34d"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#1c1c24"/>
+  <!-- Pint glass -->
+  <path d="M60 50 L65 160 L135 160 L140 50 Z" fill="url(#hazy)" opacity="0.85"/>
+  <!-- Foam -->
+  <ellipse cx="100" cy="50" rx="40" ry="12" fill="#ffffff"/>
+  <ellipse cx="85" cy="48" rx="8" ry="5" fill="#fef3c7"/>
+  <ellipse cx="110" cy="46" rx="10" ry="6" fill="#fef3c7"/>
+</svg>
+
+
